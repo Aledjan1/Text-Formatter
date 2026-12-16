@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text Studio</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <div class="logo">Tt</div>
+
+        <div class="heading">
+          <h1>Text Studio</h1>
+          <p>Write. Transform. Refine.</p>
+        </div>
+
+        <span class="version">V.01</span>
+      </header>
+
+      <section class="toolbar">
+        <h2 class="section-label">Transform text</h2>
+
+        <div class="toolbar-buttons">
+          <button id="uppercase-btn" class="tool-btn">UPPERCASE</button>
+
+          <button id="lowercase-btn" class="tool-btn">lowercase</button>
+
+          <button id="capitalize-btn" class="tool-btn">Capitalize</button>
+
+          <button id="spaces-btn" class="tool-btn">Clean spaces</button>
+        </div>
+      </section>
+
+      <section class="editor">
+        <div class="editor-header">
+          <span class="section-label">Text editor</span>
+
+          <span class="live-status">
+            <span class="status-dot"></span>
+            Live editing
+          </span>
+        </div>
+
+        <textarea
+          id="text-input"
+          placeholder="Start typing or paste your text here..."
+          aria-label="Text editor"
+          spellcheck="false"
+        ></textarea>
+
+        <div class="editor-footer">
+          <span>Plain text</span>
+          <span>UTF-8</span>
+        </div>
+      </section>
+
+      <section class="statistics" aria-label="Text statistics">
+        <div class="stat-card">
+          <span class="stat-label">Characters</span>
+          <strong id="character-count">0</strong>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-label">Words</span>
+          <strong id="word-count">0</strong>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-label">Lines</span>
+          <strong id="line-count">0</strong>
+        </div>
+      </section>
+
+      <div class="actions">
+        <button id="clear-btn" class="clear-btn">Clear text</button>
+
+        <button id="copy-btn" class="copy-btn">Copy text</button>
+      </div>
+
+      <footer class="app-footer">
+        <span>TEXT STUDIO</span>
+        <span>Made with Vanilla JavaScript</span>
+      </footer>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>

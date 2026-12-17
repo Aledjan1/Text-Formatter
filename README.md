@@ -83,4 +83,8 @@ Development completed. Final functional testing in progress.
 
 Developed as part of my JavaScript learning journey.
 
+## Live Demo 
+
+https://aledjan1.github.io/Text-Formatter/
+
 **Week 4 — Day 26 | JavaScript Fundamentals**

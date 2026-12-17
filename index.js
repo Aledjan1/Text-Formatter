@@ -83,22 +83,35 @@ function copyText() {
     });
 }
 
+function selectButton(button) {
+    uppercaseBtn.classList.remove("active");
+    lowercaseBtn.classList.remove("active");
+    capitalizeBtn.classList.remove("active");
+    spacesBtn.classList.remove("active");
+
+    button.classList.add("active");
+}
+
 uppercaseBtn.addEventListener("click", function() {
+    selectButton(uppercaseBtn);
     textInput.value = toUppercase(textInput.value);
     updateStatistics();
 });
 
 lowercaseBtn.addEventListener("click", function() {
+    selectButton(lowercaseBtn);
     textInput.value = toLowercase(textInput.value);
     updateStatistics();
 });
 
 capitalizeBtn.addEventListener("click", function() {
+    selectButton(capitalizeBtn);
     textInput.value = capitalize(textInput.value);
     updateStatistics();
 });
 
 spacesBtn.addEventListener("click", function() {
+    selectButton(spacesBtn);
     textInput.value = cleanSpaces(textInput.value);
     updateStatistics();
 });
